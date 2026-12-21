@@ -1,0 +1,73 @@
+<svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141312"/>
+      <stop offset="55%" stop-color="#1B1816"/>
+      <stop offset="100%" stop-color="#12100F"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="84%" cy="32%" r="48%">
+      <stop offset="0%" stop-color="#D97757" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#D97757" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bar" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#D97757"/>
+      <stop offset="65%" stop-color="#E5987B"/>
+      <stop offset="100%" stop-color="#1E7F5C"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="420" rx="20" fill="url(#bg)"/>
+  <rect width="1280" height="420" rx="20" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="1278.5" height="418.5" rx="19.25" stroke="#332E2B" stroke-width="1.5"/>
+  <rect x="0" y="0" width="1280" height="5" fill="url(#bar)"/>
+
+  <!-- Subtle architectural grid lines -->
+  <g stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1">
+    <line x1="0" y1="105" x2="1280" y2="105"/>
+    <line x1="0" y1="210" x2="1280" y2="210"/>
+    <line x1="0" y1="315" x2="1280" y2="315"/>
+    <line x1="320" y1="0" x2="320" y2="420"/>
+    <line x1="640" y1="0" x2="640" y2="420"/>
+    <line x1="960" y1="0" x2="960" y2="420"/>
+  </g>
+
+  <!-- Kicker pill -->
+  <rect x="64" y="54" width="388" height="34" rx="17" fill="#2A2320" stroke="#D97757" stroke-opacity="0.45"/>
+  <circle cx="84" cy="71" r="5" fill="#D97757"/>
+  <text x="100" y="76" fill="#E8A990" font-family="Consolas, monospace" font-size="14" font-weight="700" letter-spacing="1.2">CLAUDE OPUS 5.6 + SONNET 5.6 · HARNESS</text>
+
+  <!-- Main Title -->
+  <text x="64" y="164" fill="#FAF8F5" font-family="Segoe UI, system-ui, sans-serif" font-size="68" font-weight="800" letter-spacing="-1.8">opus56-harness</text>
+  <text x="64" y="216" fill="#B8B0A8" font-family="Segoe UI, system-ui, sans-serif" font-size="24" font-weight="400">Drop-in context engineering, honest stop-gate hooks &amp; Opus/Sonnet smart routing for Claude Code.</text>
+
+  <!-- Metric Pills -->
+  <g font-family="Consolas, monospace" font-size="15" font-weight="700">
+    <rect x="64" y="262" width="232" height="58" rx="12" fill="#1E1B19" stroke="#3A3430"/>
+    <text x="84" y="286" fill="#D97757">-84% CONTEXT BLOAT</text>
+    <text x="84" y="307" fill="#8C857E" font-size="12" font-weight="400">auto-pruned tool logs</text>
+
+    <rect x="314" y="262" width="240" height="58" rx="12" fill="#1E1B19" stroke="#3A3430"/>
+    <text x="334" y="286" fill="#4ADE80">HONEST STOP HOOK</text>
+    <text x="334" y="307" fill="#8C857E" font-size="12" font-weight="400">blocks fake passing tests</text>
+
+    <rect x="572" y="262" width="256" height="58" rx="12" fill="#1E1B19" stroke="#3A3430"/>
+    <text x="592" y="286" fill="#F5C06A">512+ CACHE PREFIX</text>
+    <text x="592" y="307" fill="#8C857E" font-size="12" font-weight="400">$4.00 -&gt; $0.40/M cached</text>
+  </g>
+
+  <!-- Footer tag -->
+  <text x="64" y="368" fill="#6F6963" font-family="Consolas, monospace" font-size="14">ZERO DEPENDENCIES  ·  PYTHON STDLIB  ·  MIT LICENSE  ·  READY FOR CLAUDE CODE</text>
+
+  <!-- Right Claude-inspired geometric burst emblem -->
+  <g transform="translate(1070, 210)">
+    <rect x="-92" y="-92" width="184" height="184" rx="44" fill="#D97757"/>
+    <g stroke="#FFFFFF" stroke-width="11" stroke-linecap="round">
+      <line x1="0" y1="-56" x2="0" y2="56"/>
+      <line x1="-56" y1="0" x2="56" y2="0"/>
+      <line x1="-40" y1="-40" x2="40" y2="40"/>
+      <line x1="40" y1="-40" x2="-40" y2="40"/>
+      <line x1="-22" y1="-52" x2="22" y2="52"/>
+      <line x1="22" y1="-52" x2="-22" y2="52"/>
+    </g>
+    <circle cx="0" cy="0" r="14" fill="#FFFFFF"/>
+  </g>
+</svg>
